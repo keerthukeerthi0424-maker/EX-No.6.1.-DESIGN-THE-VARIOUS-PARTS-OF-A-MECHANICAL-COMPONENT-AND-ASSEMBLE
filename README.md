@@ -25,22 +25,25 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+1. Select create sketch and choose the top plane.
+### Base plate
+ 1. Create a new sketch on the XY plane. Draw the base plate profile using the line tool according to the given dimension. Apply the required dimension. Use the Circle tool to create the required holes. Create the horizontal slot with a centre distance of 15 mm. Apply the specified hole diameters and R3 fillet. Finish the sketch. Select Extrude and give a thickness of 4 mm. Save the component as Base Plate.
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+### Linkage
+1. Open Autodesk Fusion 360 and create a New Design. Select Create Sketch and choose the XY plane. Draw two concentric circles at the top end. Draw another two concentric circles at the bottom end. Set the inner hole diameter to 6 mm. Set the distance between the two hole centres to 45 mm. Draw two parallel lines connecting the outer circular profiles. Make the central connecting strip 5 mm wide. Trim the unwanted portions to form one closed linkage profile. Apply the overall length of 56 mm as shown in the drawing. Finish the sketch. Select Extrude and give a thickness of 4 mm. Save the component as Linkage.
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+### Gear linkage
+1. Select Create Sketch and choose the XY plane. Draw a circle at the upper portion with a radius of 15 mm. Draw a concentric inner circle with a radius of 3 mm for the centre hole. Keep the left curved portion smooth and create gear teeth along the right curved portion as shown in the drawing. Use the Line tool to draw two parallel lines extending downwards from the gear head. Maintain the connecting arm width according to the drawing. At the bottom end, draw a circle with a radius of 6 mm. Draw an inner circle with a radius of 3 mm to create the bottom hole. Connect the arm to the bottom circular portion and trim the unwanted lines. Use the required small tooth profile shown in Detail A to complete the gear teeth. Apply the overall height of 71.97 mm. Finish the sketch. Select Extrude and give a thickness of 4 mm. Save the component as Gear Linkage.
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+### Finger 
+1. Select Create Sketch and choose the XY plane.Draw a circle at the upper portion with a radius of 15 mm.Draw a concentric inner circle with a radius of 3 mm for the centre hole.Keep the left curved portion smooth and create gear teeth along the right curved portion as shown in the drawing.Use the Line tool to draw two parallel lines extending downwards from the gear head.Maintain the connecting arm width according to the drawing.At the bottom end, draw a circle with a radius of 6 mm.Draw an inner circle with a radius of 3 mm to create the bottom hole.Connect the arm to the bottom circular portion and trim the unwanted lines.Use the required small tooth profile shown in Detail A to complete the gear teeth. Apply the overall height of 71.87 mm. Finish the sketch. Select Extrude and give a thickness of 4 mm. Save the component as Gear Linkage.
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+### Final Assembly 
+1. Open a new design and insert the Base Plate. Fix it using the Ground option.
+Insert the two Gear Linkage components and position them so that their gear teeth mesh correctly.
+Attach the Linkage components to the gear and other pivot points using Revolute Joints.
+Attach the Finger components to the outer ends using the required joints and pins.
+Check the alignment and movement of all components, then save the completed assembly.
 
 ### Note: 
 If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
